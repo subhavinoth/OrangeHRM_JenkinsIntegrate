@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-20T16:18:33 EST" name="Suite" finished-at="2025-11-20T16:18:38 EST" duration-ms="4837">
+    <groups>
+    </groups>
+    <test started-at="2025-11-20T16:18:33 EST" name="Test1" finished-at="2025-11-20T16:18:38 EST" duration-ms="4837">
+      <class name="testcases.PageTitle">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcases.PageTitle@77fbd92c]" started-at="2025-11-20T16:18:33 EST" name="setup" finished-at="2025-11-20T16:18:36 EST" duration-ms="2971" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setLogger(java.lang.String)[pri:0, instance:testcases.PageTitle@77fbd92c]" started-at="2025-11-20T16:18:36 EST" name="setLogger" finished-at="2025-11-20T16:18:38 EST" duration-ms="1618" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://opensource-demo.orangehrmlive.com/web/index.php/auth/login]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setLogger -->
+        <test-method signature="getTitle(java.lang.String)[pri:0, instance:testcases.PageTitle@77fbd92c]" started-at="2025-11-20T16:18:38 EST" name="getTitle" data-provider="title" finished-at="2025-11-20T16:18:38 EST" duration-ms="30" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[OrangeHRM]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.PageTitle@77fbd92c]" started-at="2025-11-20T16:18:38 EST" name="tearDown" finished-at="2025-11-20T16:18:38 EST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.PageTitle -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
